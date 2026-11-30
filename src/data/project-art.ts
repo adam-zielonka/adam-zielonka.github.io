@@ -226,4 +226,17 @@ O O O . .  -->  . O O . .
   marriage 100  |  1000 |
                 '-------'`,
   },
+  "klasyczna-tarcza": {
+    description:
+      "A watch screen with cut corners, hands at ten past ten, the moon in a round window and the date along the corners",
+    drawing: String.raw`   .--------------.---.
+  / STY    12     ( C )|
+ /           /    '---'|
+|  10     \ /       2  |
+| 9        o         3 |
+|                      |
+|  8                4  |
+ \ PN  7   6   5  30  /
+  '------------------'`,
+  },
 } satisfies Record<string, ProjectArt>;

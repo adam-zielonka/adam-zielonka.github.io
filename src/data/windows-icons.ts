@@ -1281,6 +1281,30 @@ const icons: Readonly<Record<string, string>> = {
       pixels(["###", "#.#", "#.#", "#.#", "###"], x, 21, p.yellow),
     ),
   ),
+  "klasyczna-tarcza": art(
+    rect(11, 0, 10, 32, p.black),
+    rect(13, 0, 6, 32, p.charcoal),
+    path("M9 5h16l4 4v16l-4 4H9l-4-4V9Z", p.charcoal),
+    path("M7 3h16l4 4v16l-4 4H7l-4-4V7Z", p.black),
+    path("M7 4h16l3 3v16l-3 3H7l-3-3V7Z", p.gray),
+    path("M7 4h16v1H7L5 7v16H4V7Z", p.silver),
+    ...[9, 18].map(y =>
+      art(rect(1, y, 2, 3, p.black), rect(27, y, 2, 3, p.black)),
+    ),
+    path("M9 6h15v15l-3 3H9l-3-3V9Z", p.black),
+    ...[
+      [14, 8],
+      [14, 20],
+      [8, 14],
+      [20, 14],
+    ].map(([x, y]) => rect(x, y, 2, 2, p.white)),
+    pixels(["#..", ".##"], 11, 12, p.white),
+    pixels(["..##", "##.."], 16, 12, p.white),
+    rect(14, 14, 2, 2, p.white),
+    path("M20 4h4l2 2v5l-2 2h-4l-2-2V6Z", p.gray),
+    path("M20 5h4l1 1v5l-1 1h-4l-1-1V6Z", p.black),
+    path("M21 6h2l1 1v3l-1 1h-2Z", p.white),
+  ),
 };
 
 /** Decorative artwork: the containing control supplies its accessible label. */
