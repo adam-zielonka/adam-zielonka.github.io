@@ -239,4 +239,17 @@ O O O . .  -->  . O O . .
  \ PN  7   6   5  30  /
   '------------------'`,
   },
+  skryba: {
+    description:
+      "A quill writing the first chapter on a page, above a line of saved versions",
+    drawing: String.raw` .----------------.    .
+ |  CHAPTER ONE   |   /|
+ |                |  //|
+ | ~~~~~~~~~~~~~  | ///
+ | ~~~~~~~~~~     |//'
+ | ~~~~~~~~~~~~~  /'
+ | ~~~~~~~ _____.'|
+ '----------------'
+   v1 --- v2 --- v3`,
+  },
 } satisfies Record<string, ProjectArt>;

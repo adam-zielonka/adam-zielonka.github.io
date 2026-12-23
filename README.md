@@ -339,7 +339,7 @@ browser that Node reads for the fallback; editing, adding or deleting a project
 Markdown file reloads the development page. No generated content files or extra
 build commands are needed.
 
-The catalog contains 20 projects, including Soma, DOS Pascal Docker and the
+The catalog contains 21 projects, including Soma, DOS Pascal Docker and the
 Analytic Hierarchy Process desktop app. Each entry includes its purpose, implementation
 and technology stack. Use the optional `releases` field for projects with
 published downloads; `releases/latest` keeps the link pointed at the latest
